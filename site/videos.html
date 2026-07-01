@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Videos · Fort Bliss</title>
+  <meta name="description" content="Music videos and full-EP streams from Fort Bliss, the electronic band from Amsterdam." />
+  <meta property="og:title" content="Videos · Fort Bliss" />
+  <meta property="og:description" content="Music videos from Fort Bliss, the electronic band from Amsterdam." />
+  <meta property="og:image" content="assets/images/og-share-8127.jpg" />
+
+  <link rel="icon" href="assets/branding/favicon.ico" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a href="index.html" class="brand">Fort Bliss</a>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="index.html#band">Band</a></li>
+          <li><a href="index.html#music">Music</a></li>
+          <li><a href="videos.html" aria-current="page">Videos</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="page-head">
+      <div class="container">
+        <h1>Videos</h1>
+        <p>Music videos and full-EP streams from the years Fort Bliss was making records. Click any thumbnail to play.</p>
+      </div>
+    </div>
+
+    <section>
+      <div class="container">
+        <div class="video-grid" id="video-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          Fort Bliss
+          <span>Electronic band · Amsterdam</span>
+        </div>
+        <ul class="footer-links">
+          <li><a href="https://open.spotify.com/artist/5m0d1rEw0f6V74lHm0oUGC" target="_blank" rel="noopener">Spotify</a></li>
+          <li><a href="https://music.apple.com/nl/artist/fort-bliss/1323751834" target="_blank" rel="noopener">Apple Music</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <p class="copyright">© Fort Bliss. Auke van der Wielen &amp; Andreas Willemse.</p>
+    </div>
+  </footer>
+
+  <script>
+    // Video list in document order from the original site.
+    window.FORT_BLISS_VIDEOS = [
+      { id: "bsXqAvA_Y8Y", title: "Munt" },
+      { id: "7CPVglRfneQ", title: "With Permission I'm Falling" },
+      { id: "YEwwyLkM8fA", title: "EP II (all songs)" },
+      { id: "TYxbip5QPxI", title: "When We Make Love (remix)" },
+      { id: "JyoHstG9t-8", title: "When We Make Love I Think Of Her" },
+      { id: "qW8YJN6EPoE", title: "It Starts With Piano" },
+      { id: "krY3BI8C3bA", title: "Good Men" },
+      { id: "tNjQr7B7COY", title: "Saying" },
+      { id: "elwjFss4658", title: "A" },
+      { id: "IN1MW4LaxIc", title: "Rival" }
+    ];
+  </script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

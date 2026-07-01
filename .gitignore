@@ -1,0 +1,10 @@
+# macOS
+.DS_Store
+**/.DS_Store
+__MACOSX/
+
+# Local tooling / preview config (not needed for deploy)
+.claude/
+
+# Original Squarespace scrape — reference only, kept out of the deployed repo
+_source/
